@@ -1,0 +1,39 @@
+{
+  "items": {
+    "fajr": {
+      "enabled": true,
+      "offset_minutes": 0,
+      "volume": 80
+    },
+    "sunrise": {
+      "enabled": true,
+      "offset_minutes": 0,
+      "volume": 80
+    },
+    "asmaul_husna": {
+      "enabled": true,
+      "offset_minutes": 3,
+      "volume": 80
+    },
+    "dhuhr": {
+      "enabled": true,
+      "offset_minutes": 0,
+      "volume": 80
+    },
+    "asr": {
+      "enabled": true,
+      "offset_minutes": 0,
+      "volume": 80
+    },
+    "maghrib": {
+      "enabled": true,
+      "offset_minutes": 5,
+      "volume": 80
+    },
+    "isha": {
+      "enabled": true,
+      "offset_minutes": 0,
+      "volume": 80
+    }
+  }
+}
